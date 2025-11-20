@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: cursive;
+}
+body{
+    background-image:url("fpage1.jpg");
+    background-size: cover;
+}
+.navbar{
+    margin-top: 20px;
+    margin-left: 10%;
+    height: 60px;
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: wheat;
+    border-radius: 25px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+button{
+    border-radius: 25px;
+    padding: 5px;
+    background-color: blueviolet;
+}
+.detail{
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+}
+.btn{
+    width: 15%;
+    display: flex;
+    justify-content: space-around;
+}
+.main{
+    height: 400px;
+    width: 50%;
+    margin-left: 500px;
+    margin-top: 50px;
+}
+.mtxt{
+    font-weight: 900;
+    font-size: 35px;
+    line-height: 60px;
+}
+.stxt{
+    font-size: 20px;
+    margin-top: 20px;
+    line-height: 40px;
+}
+.sub{
+    margin-top: 20px;
+    width: 200px;
+    height: 50px;
+    margin-left: 20px;
+    font-size: 20px;
+    border-radius: 25px;
+    background-color: blueviolet;
+}
